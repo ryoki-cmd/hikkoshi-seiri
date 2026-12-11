@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "trucks": [
   {
    "id": "box",
@@ -185,12 +185,12 @@
    "name": "冷蔵庫 〜150L",
    "cat": "appliance",
    "upright": true,
-   "w": 47.2,
-   "d": 49.8,
-   "h": 85.2,
-   "n": 43,
+   "w": 47.3,
+   "d": 49.9,
+   "h": 85.5,
+   "n": 44,
    "src": {
-    "name": "家電データ 43機種の中央値",
+    "name": "家電データ 44機種の中央値",
     "url": ""
    }
   },
@@ -227,12 +227,12 @@
    "name": "冷蔵庫 451L〜",
    "cat": "appliance",
    "upright": true,
-   "w": 66.8,
+   "w": 65.0,
    "d": 69.9,
    "h": 183.3,
-   "n": 10,
+   "n": 11,
    "src": {
-    "name": "家電データ 10機種の中央値",
+    "name": "家電データ 11機種の中央値",
     "url": ""
    }
   },
@@ -242,7 +242,7 @@
    "cat": "appliance",
    "upright": true,
    "w": 56.5,
-   "d": 56.0,
+   "d": 56.8,
    "h": 95.5,
    "n": 31,
    "src": {
@@ -304,14 +304,14 @@
    "cat": "bed",
    "w": 98.0,
    "d": 207.0,
-   "h": 60.0,
-   "n": 47,
+   "h": 62.5,
+   "n": 50,
    "vol_q": [
-    0.719,
-    1.401
+    0.733,
+    1.44
    ],
    "src": {
-    "name": "Yahoo!ショッピングの出品47件の中央値",
+    "name": "Yahoo!ショッピングの出品50件の中央値",
     "url": ""
    }
   },
@@ -390,13 +390,13 @@
    "w": 54.5,
    "d": 41.5,
    "h": 100.0,
-   "n": 70,
+   "n": 71,
    "vol_q": [
     0.153,
-    0.281
+    0.278
    ],
    "src": {
-    "name": "Yahoo!ショッピングの出品70件の中央値",
+    "name": "Yahoo!ショッピングの出品71件の中央値",
     "url": ""
    }
   },
@@ -404,16 +404,16 @@
    "id": "microwave",
    "name": "電子レンジ",
    "cat": "appliance",
-   "w": 45.8,
+   "w": 45.7,
    "d": 35.2,
-   "h": 28.5,
-   "n": 26,
+   "h": 28.1,
+   "n": 25,
    "vol_q": [
-    0.043,
-    0.051
+    0.042,
+    0.047
    ],
    "src": {
-    "name": "Yahoo!ショッピングの出品26件の中央値",
+    "name": "Yahoo!ショッピングの出品25件の中央値",
     "url": ""
    }
   },
@@ -421,16 +421,16 @@
    "id": "dining",
    "name": "ダイニングテーブル（2人）",
    "cat": "furniture",
-   "w": 77.5,
+   "w": 75.0,
    "d": 70.0,
-   "h": 72.2,
-   "n": 52,
+   "h": 72.5,
+   "n": 51,
    "vol_q": [
-    0.361,
-    0.47
+    0.36,
+    0.458
    ],
    "src": {
-    "name": "Yahoo!ショッピングの出品52件の中央値",
+    "name": "Yahoo!ショッピングの出品51件の中央値",
     "url": ""
    }
   }
@@ -502,8 +502,8 @@
    "confidence": "高"
   },
   {
-   "id": "fridge:HR-D16F",
-   "name": "ハイセンス 冷蔵庫 HR-D16F",
+   "id": "fridge:HR-D16FB",
+   "name": "ハイセンス 冷蔵庫 HR-D16FB",
    "kind": "fridge",
    "w": 48.1,
    "d": 58.6,
@@ -763,21 +763,21 @@
    "confidence": "高"
   },
   {
-   "id": "fridge:RCT128BL1JP",
-   "name": "COMFEE' 冷蔵庫 RCT128BL1JP",
-   "kind": "fridge",
-   "w": 47.0,
-   "d": 52.0,
-   "h": 119.0,
-   "confidence": "中"
-  },
-  {
    "id": "fridge:GU65S",
    "name": "冷蔵庫 GU65S",
    "kind": "fridge",
    "w": 44.4,
    "d": 45.6,
    "h": 64.0,
+   "confidence": "中"
+  },
+  {
+   "id": "fridge:RCT128BL1JP",
+   "name": "COMFEE' 冷蔵庫 RCT128BL1JP",
+   "kind": "fridge",
+   "w": 47.0,
+   "d": 52.0,
+   "h": 119.0,
    "confidence": "中"
   },
   {
@@ -889,15 +889,6 @@
    "confidence": "中"
   },
   {
-   "id": "fridge:HR-G16AM",
-   "name": "ハイセンス 冷蔵庫 HR-G16AM",
-   "kind": "fridge",
-   "w": 48.1,
-   "d": 58.3,
-   "h": 127.9,
-   "confidence": "中"
-  },
-  {
    "id": "fridge:MR-C33M",
    "name": "三菱電機 冷蔵庫 MR-C33M",
    "kind": "fridge",
@@ -907,21 +898,21 @@
    "confidence": "高"
   },
   {
+   "id": "fridge:HR-G16AM",
+   "name": "ハイセンス 冷蔵庫 HR-G16AM",
+   "kind": "fridge",
+   "w": 48.1,
+   "d": 58.3,
+   "h": 127.9,
+   "confidence": "中"
+  },
+  {
    "id": "fridge:NR-B18C3",
    "name": "パナソニック 冷蔵庫 NR-B18C3",
    "kind": "fridge",
    "w": 49.7,
    "d": 59.5,
    "h": 135.0,
-   "confidence": "高"
-  },
-  {
-   "id": "fridge:AQR-14A",
-   "name": "アクア 冷蔵庫 AQR-14A",
-   "kind": "fridge",
-   "w": 50.0,
-   "d": 56.8,
-   "h": 118.4,
    "confidence": "高"
   },
   {
@@ -943,12 +934,21 @@
    "confidence": "高"
   },
   {
-   "id": "fridge:NR-B16C3",
-   "name": "パナソニック 冷蔵庫 NR-B16C3",
+   "id": "fridge:AQR-14A",
+   "name": "アクア 冷蔵庫 AQR-14A",
    "kind": "fridge",
-   "w": 49.7,
-   "d": 59.5,
-   "h": 122.0,
+   "w": 50.0,
+   "d": 56.8,
+   "h": 118.4,
+   "confidence": "高"
+  },
+  {
+   "id": "fridge:FJ-HM7K",
+   "name": "シャープ 冷蔵庫 FJ-HM7K",
+   "kind": "fridge",
+   "w": 49.5,
+   "d": 59.8,
+   "h": 77.0,
    "confidence": "高"
   },
   {
@@ -979,13 +979,13 @@
    "confidence": "高"
   },
   {
-   "id": "fridge:FJ-HM7K",
-   "name": "シャープ 冷蔵庫 FJ-HM7K",
+   "id": "fridge:IRSN-SX43A",
+   "name": "アイリスオーヤマ 冷蔵庫 IRSN-SX43A",
    "kind": "fridge",
-   "w": 49.5,
-   "d": 59.8,
-   "h": 77.0,
-   "confidence": "高"
+   "w": 65.0,
+   "d": 62.8,
+   "h": 183.0,
+   "confidence": "中"
   },
   {
    "id": "fridge:AQR-16A",
@@ -995,15 +995,6 @@
    "d": 60.0,
    "h": 139.5,
    "confidence": "高"
-  },
-  {
-   "id": "fridge:IRSN-SX43A",
-   "name": "アイリスオーヤマ 冷蔵庫 IRSN-SX43A",
-   "kind": "fridge",
-   "w": 65.0,
-   "d": 62.8,
-   "h": 183.0,
-   "confidence": "中"
   },
   {
    "id": "fridge:JR-NF121C",
@@ -1039,6 +1030,15 @@
    "w": 68.5,
    "d": 69.9,
    "h": 170.5,
+   "confidence": "中"
+  },
+  {
+   "id": "fridge:MR-WZ61M",
+   "name": "三菱電機 冷蔵庫 MR-WZ61M",
+   "kind": "fridge",
+   "w": 68.5,
+   "d": 73.8,
+   "h": 183.3,
    "confidence": "中"
   },
   {
@@ -1096,6 +1096,15 @@
    "confidence": "中"
   },
   {
+   "id": "fridge:GR-Y36SC",
+   "name": "東芝 冷蔵庫 GR-Y36SC",
+   "kind": "fridge",
+   "w": 60.0,
+   "d": 66.5,
+   "h": 175.7,
+   "confidence": "中"
+  },
+  {
    "id": "fridge:JR-NF140P",
    "name": "ハイアール 冷蔵庫 JR-NF140P",
    "kind": "fridge",
@@ -1105,12 +1114,39 @@
    "confidence": "中"
   },
   {
+   "id": "fridge:MR-WXD70N",
+   "name": "三菱電機 冷蔵庫 MR-WXD70N",
+   "kind": "fridge",
+   "w": 80.0,
+   "d": 73.8,
+   "h": 182.1,
+   "confidence": "中"
+  },
+  {
+   "id": "fridge:NR-B16C3",
+   "name": "パナソニック 冷蔵庫 NR-B16C3",
+   "kind": "fridge",
+   "w": 49.7,
+   "d": 59.5,
+   "h": 122.0,
+   "confidence": "中"
+  },
+  {
    "id": "fridge:JR-M28AL",
    "name": "ハイアール 冷蔵庫 JR-M28AL",
    "kind": "fridge",
    "w": 54.5,
    "d": 60.2,
    "h": 182.5,
+   "confidence": "中"
+  },
+  {
+   "id": "fridge:HR-D140KW",
+   "name": "ハイセンス 冷蔵庫 HR-D140KW",
+   "kind": "fridge",
+   "w": 48.1,
+   "d": 58.6,
+   "h": 112.7,
    "confidence": "中"
   },
   {
@@ -1159,24 +1195,6 @@
    "confidence": "中"
   },
   {
-   "id": "fridge:MR-WZ61N",
-   "name": "三菱電機 冷蔵庫 MR-WZ61N",
-   "kind": "fridge",
-   "w": 68.5,
-   "d": 73.8,
-   "h": 183.3,
-   "confidence": "中"
-  },
-  {
-   "id": "fridge:IRGN-C50A",
-   "name": "アイリスオーヤマ 冷蔵庫 IRGN-C50A",
-   "kind": "fridge",
-   "w": 68.5,
-   "d": 69.9,
-   "h": 183.3,
-   "confidence": "高"
-  },
-  {
    "id": "fridge:R-MR7SHL",
    "name": "日立 冷蔵庫 R-MR7SHL",
    "kind": "fridge",
@@ -1186,20 +1204,20 @@
    "confidence": "中"
   },
   {
-   "id": "fridge:GR-Y36SC",
-   "name": "東芝 冷蔵庫 GR-Y36SC",
-   "kind": "fridge",
-   "w": 60.0,
-   "d": 66.5,
-   "h": 175.7,
-   "confidence": "中"
-  },
-  {
    "id": "fridge:GR-Y460FZ",
    "name": "東芝 冷蔵庫 GR-Y460FZ",
    "kind": "fridge",
    "w": 65.0,
    "d": 65.2,
+   "h": 183.3,
+   "confidence": "中"
+  },
+  {
+   "id": "fridge:MR-JW55N-M",
+   "name": "三菱電機 冷蔵庫 MR-JW55N-M",
+   "kind": "fridge",
+   "w": 65.0,
+   "d": 69.9,
    "h": 183.3,
    "confidence": "中"
   },
@@ -1366,15 +1384,6 @@
    "confidence": "高"
   },
   {
-   "id": "washer:YWM-100",
-   "name": "山善 洗濯機 YWM-100",
-   "kind": "washer",
-   "w": 63.0,
-   "d": 64.0,
-   "h": 103.5,
-   "confidence": "高"
-  },
-  {
    "id": "washer:AW-5GA4",
    "name": "東芝 洗濯機 AW-5GA4",
    "kind": "washer",
@@ -1384,12 +1393,21 @@
    "confidence": "中"
   },
   {
-   "id": "washer:AW-45GA4",
-   "name": "東芝 洗濯機 AW-45GA4",
+   "id": "washer:YWM-100",
+   "name": "山善 洗濯機 YWM-100",
    "kind": "washer",
-   "w": 55.5,
-   "d": 56.0,
-   "h": 94.5,
+   "w": 63.0,
+   "d": 64.0,
+   "h": 103.5,
+   "confidence": "高"
+  },
+  {
+   "id": "washer:JW-HD100A",
+   "name": "ハイアール 洗濯機 JW-HD100A",
+   "kind": "washer",
+   "w": 59.0,
+   "d": 57.5,
+   "h": 94.0,
    "confidence": "中"
   },
   {
@@ -1411,21 +1429,21 @@
    "confidence": "中"
   },
   {
-   "id": "washer:ES-GE7K",
-   "name": "シャープ 洗濯機 ES-GE7K",
-   "kind": "washer",
-   "w": 56.5,
-   "d": 53.8,
-   "h": 89.8,
-   "confidence": "中"
-  },
-  {
    "id": "washer:MW100WP02",
    "name": "maxzen 洗濯機 MW100WP02",
    "kind": "washer",
    "w": 54.0,
    "d": 56.8,
    "h": 95.5,
+   "confidence": "中"
+  },
+  {
+   "id": "washer:ES-GE7K",
+   "name": "シャープ 洗濯機 ES-GE7K",
+   "kind": "washer",
+   "w": 56.5,
+   "d": 53.8,
+   "h": 89.8,
    "confidence": "中"
   },
   {
