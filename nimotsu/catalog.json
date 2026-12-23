@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "trucks": [
   {
    "id": "box",
@@ -201,10 +201,10 @@
    "upright": true,
    "w": 54.0,
    "d": 60.0,
-   "h": 162.1,
-   "n": 27,
+   "h": 161.6,
+   "n": 26,
    "src": {
-    "name": "家電データ 27機種の中央値",
+    "name": "家電データ 26機種の中央値",
     "url": ""
    }
   },
@@ -215,7 +215,7 @@
    "upright": true,
    "w": 60.0,
    "d": 65.6,
-   "h": 181.0,
+   "h": 182.0,
    "n": 15,
    "src": {
     "name": "家電データ 15機種の中央値",
@@ -230,9 +230,9 @@
    "w": 68.5,
    "d": 69.9,
    "h": 183.3,
-   "n": 7,
+   "n": 8,
    "src": {
-    "name": "家電データ 7機種の中央値",
+    "name": "家電データ 8機種の中央値",
     "url": ""
    }
   },
@@ -370,16 +370,16 @@
    "id": "tvstand",
    "name": "テレビ台",
    "cat": "furniture",
-   "w": 107.4,
+   "w": 105.3,
    "d": 39.5,
    "h": 36.0,
-   "n": 30,
+   "n": 31,
    "vol_q": [
-    0.126,
-    0.199
+    0.127,
+    0.203
    ],
    "src": {
-    "name": "Yahoo!ショッピングの出品30件の中央値",
+    "name": "Yahoo!ショッピングの出品31件の中央値",
     "url": ""
    }
   },
@@ -387,16 +387,16 @@
    "id": "chest",
    "name": "チェスト（5段）",
    "cat": "furniture",
-   "w": 54.2,
+   "w": 54.5,
    "d": 41.5,
    "h": 100.0,
-   "n": 70,
+   "n": 71,
    "vol_q": [
     0.153,
-    0.282
+    0.29
    ],
    "src": {
-    "name": "Yahoo!ショッピングの出品70件の中央値",
+    "name": "Yahoo!ショッピングの出品71件の中央値",
     "url": ""
    }
   },
@@ -718,6 +718,15 @@
    "confidence": "高"
   },
   {
+   "id": "fridge:NR-A50D",
+   "name": "パナソニック 冷蔵庫 NR-A50D",
+   "kind": "fridge",
+   "w": 46.0,
+   "d": 49.6,
+   "h": 48.8,
+   "confidence": "高"
+  },
+  {
    "id": "fridge:JR253HM01",
    "name": "maxzen 冷蔵庫 JR253HM01",
    "kind": "fridge",
@@ -733,15 +742,6 @@
    "w": 46.0,
    "d": 49.6,
    "h": 69.5,
-   "confidence": "高"
-  },
-  {
-   "id": "fridge:NR-A50D",
-   "name": "パナソニック 冷蔵庫 NR-A50D",
-   "kind": "fridge",
-   "w": 46.0,
-   "d": 49.6,
-   "h": 48.8,
    "confidence": "高"
   },
   {
@@ -1051,15 +1051,6 @@
    "confidence": "中"
   },
   {
-   "id": "fridge:NR-C33ES2L",
-   "name": "パナソニック 冷蔵庫 NR-C33ES2L",
-   "kind": "fridge",
-   "w": 60.0,
-   "d": 60.0,
-   "h": 169.5,
-   "confidence": "中"
-  },
-  {
    "id": "fridge:NR-C344C",
    "name": "パナソニック 冷蔵庫 NR-C344C",
    "kind": "fridge",
@@ -1096,15 +1087,6 @@
    "confidence": "中"
   },
   {
-   "id": "fridge:GR-A41GXH",
-   "name": "東芝 冷蔵庫 GR-A41GXH",
-   "kind": "fridge",
-   "w": 60.0,
-   "d": 69.2,
-   "h": 182.1,
-   "confidence": "中"
-  },
-  {
    "id": "fridge:JR-M28AL",
    "name": "ハイアール 冷蔵庫 JR-M28AL",
    "kind": "fridge",
@@ -1114,8 +1096,8 @@
    "confidence": "中"
   },
   {
-   "id": "fridge:HR-D140KW",
-   "name": "ハイセンス 冷蔵庫 HR-D140KW",
+   "id": "fridge:HR-D140KB",
+   "name": "ハイセンス 冷蔵庫 HR-D140KB",
    "kind": "fridge",
    "w": 48.1,
    "d": 58.6,
@@ -1123,8 +1105,8 @@
    "confidence": "中"
   },
   {
-   "id": "fridge:HR-D140KB",
-   "name": "ハイセンス 冷蔵庫 HR-D140KB",
+   "id": "fridge:HR-D140KW",
+   "name": "ハイセンス 冷蔵庫 HR-D140KW",
    "kind": "fridge",
    "w": 48.1,
    "d": 58.6,
@@ -1168,6 +1150,15 @@
    "confidence": "中"
   },
   {
+   "id": "fridge:GR-A41GXH",
+   "name": "東芝 冷蔵庫 GR-A41GXH",
+   "kind": "fridge",
+   "w": 60.0,
+   "d": 69.2,
+   "h": 182.1,
+   "confidence": "中"
+  },
+  {
    "id": "fridge:AQR-J14A",
    "name": "アクア 冷蔵庫 AQR-J14A",
    "kind": "fridge",
@@ -1204,12 +1195,21 @@
    "confidence": "中"
   },
   {
-   "id": "fridge:MR-CX30K",
-   "name": "三菱電機 冷蔵庫 MR-CX30K",
+   "id": "fridge:JR-G41A",
+   "name": "ハイアール 冷蔵庫 JR-G41A",
    "kind": "fridge",
-   "w": 54.0,
-   "d": 66.0,
-   "h": 175.0,
+   "w": 70.0,
+   "d": 59.4,
+   "h": 185.0,
+   "confidence": "中"
+  },
+  {
+   "id": "fridge:MR-WZ61N",
+   "name": "三菱電機 冷蔵庫 MR-WZ61N",
+   "kind": "fridge",
+   "w": 68.5,
+   "d": 73.8,
+   "h": 183.3,
    "confidence": "中"
   },
   {
@@ -1348,15 +1348,6 @@
    "confidence": "高"
   },
   {
-   "id": "washer:PS-65AS2",
-   "name": "日立 二槽式洗濯機 PS-65AS2",
-   "kind": "washer",
-   "w": 80.0,
-   "d": 43.4,
-   "h": 88.2,
-   "confidence": "高"
-  },
-  {
    "id": "washer:AW-5GA4",
    "name": "東芝 洗濯機 AW-5GA4",
    "kind": "washer",
@@ -1364,6 +1355,15 @@
    "d": 56.0,
    "h": 97.0,
    "confidence": "中"
+  },
+  {
+   "id": "washer:PS-65AS2",
+   "name": "日立 二槽式洗濯機 PS-65AS2",
+   "kind": "washer",
+   "w": 80.0,
+   "d": 43.4,
+   "h": 88.2,
+   "confidence": "高"
   },
   {
    "id": "washer:YWM-100",
