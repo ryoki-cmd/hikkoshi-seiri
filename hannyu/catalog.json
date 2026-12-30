@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "trucks": [
   {
    "id": "box",
@@ -199,12 +199,12 @@
    "name": "冷蔵庫 151〜300L",
    "cat": "appliance",
    "upright": true,
-   "w": 53.5,
+   "w": 54.0,
    "d": 60.0,
-   "h": 158.9,
-   "n": 24,
+   "h": 161.0,
+   "n": 25,
    "src": {
-    "name": "家電データ 24機種の中央値",
+    "name": "家電データ 25機種の中央値",
     "url": ""
    }
   },
@@ -214,11 +214,11 @@
    "cat": "appliance",
    "upright": true,
    "w": 60.0,
-   "d": 66.0,
-   "h": 182.0,
-   "n": 17,
+   "d": 66.2,
+   "h": 181.5,
+   "n": 16,
    "src": {
-    "name": "家電データ 17機種の中央値",
+    "name": "家電データ 16機種の中央値",
     "url": ""
    }
   },
@@ -230,9 +230,9 @@
    "w": 68.5,
    "d": 69.9,
    "h": 183.3,
-   "n": 8,
+   "n": 9,
    "src": {
-    "name": "家電データ 8機種の中央値",
+    "name": "家電データ 9機種の中央値",
     "url": ""
    }
   },
@@ -421,16 +421,16 @@
    "id": "dining",
    "name": "ダイニングテーブル（2人）",
    "cat": "furniture",
-   "w": 77.5,
+   "w": 75.0,
    "d": 70.0,
-   "h": 72.2,
-   "n": 52,
+   "h": 72.0,
+   "n": 51,
    "vol_q": [
     0.358,
-    0.47
+    0.458
    ],
    "src": {
-    "name": "Yahoo!ショッピングの出品52件の中央値",
+    "name": "Yahoo!ショッピングの出品51件の中央値",
     "url": ""
    }
   }
@@ -535,6 +535,15 @@
    "w": 48.0,
    "d": 52.5,
    "h": 91.5,
+   "confidence": "高"
+  },
+  {
+   "id": "fridge:HR-D1701W",
+   "name": "ハイセンス 冷蔵庫 HR-D1701W",
+   "kind": "fridge",
+   "w": 49.0,
+   "d": 55.8,
+   "h": 142.9,
    "confidence": "高"
   },
   {
@@ -835,15 +844,6 @@
    "confidence": "中"
   },
   {
-   "id": "fridge:AQR-20A",
-   "name": "アクア 冷蔵庫 AQR-20A",
-   "kind": "fridge",
-   "w": 53.0,
-   "d": 60.1,
-   "h": 137.5,
-   "confidence": "高"
-  },
-  {
    "id": "fridge:YFR-90",
    "name": "山善 冷蔵庫 YFR-90",
    "kind": "fridge",
@@ -871,13 +871,13 @@
    "confidence": "中"
   },
   {
-   "id": "fridge:HR-G16AM",
-   "name": "ハイセンス 冷蔵庫 HR-G16AM",
+   "id": "fridge:AQR-20A",
+   "name": "アクア 冷蔵庫 AQR-20A",
    "kind": "fridge",
-   "w": 48.1,
-   "d": 58.3,
-   "h": 127.9,
-   "confidence": "中"
+   "w": 53.0,
+   "d": 60.1,
+   "h": 137.5,
+   "confidence": "高"
   },
   {
    "id": "fridge:NR-B16C3",
@@ -916,15 +916,6 @@
    "confidence": "中"
   },
   {
-   "id": "fridge:AQR-17A",
-   "name": "アクア 冷蔵庫 AQR-17A",
-   "kind": "fridge",
-   "w": 53.0,
-   "d": 60.1,
-   "h": 122.5,
-   "confidence": "高"
-  },
-  {
    "id": "fridge:FJ-HM7K",
    "name": "シャープ 冷蔵庫 FJ-HM7K",
    "kind": "fridge",
@@ -952,15 +943,6 @@
    "confidence": "中"
   },
   {
-   "id": "fridge:AQR-36AL-DS",
-   "name": "アクア 冷蔵庫 AQR-36AL-DS",
-   "kind": "fridge",
-   "w": 60.0,
-   "d": 68.5,
-   "h": 177.5,
-   "confidence": "中"
-  },
-  {
    "id": "fridge:IRSN-SX43A",
    "name": "アイリスオーヤマ 冷蔵庫 IRSN-SX43A",
    "kind": "fridge",
@@ -976,6 +958,15 @@
    "w": 59.0,
    "d": 63.3,
    "h": 180.7,
+   "confidence": "高"
+  },
+  {
+   "id": "fridge:AQR-17A",
+   "name": "アクア 冷蔵庫 AQR-17A",
+   "kind": "fridge",
+   "w": 53.0,
+   "d": 60.1,
+   "h": 122.5,
    "confidence": "高"
   },
   {
@@ -1003,6 +994,24 @@
    "w": 47.5,
    "d": 61.5,
    "h": 129.0,
+   "confidence": "中"
+  },
+  {
+   "id": "fridge:IRGN-50A",
+   "name": "アイリスオーヤマ 冷蔵庫 IRGN-50A",
+   "kind": "fridge",
+   "w": 68.5,
+   "d": 69.9,
+   "h": 183.3,
+   "confidence": "中"
+  },
+  {
+   "id": "fridge:AQR-36AL-DS",
+   "name": "アクア 冷蔵庫 AQR-36AL-DS",
+   "kind": "fridge",
+   "w": 60.0,
+   "d": 68.5,
+   "h": 177.5,
    "confidence": "中"
   },
   {
@@ -1150,15 +1159,6 @@
    "confidence": "中"
   },
   {
-   "id": "fridge:MR-WZ61N",
-   "name": "三菱電機 冷蔵庫 MR-WZ61N",
-   "kind": "fridge",
-   "w": 68.5,
-   "d": 73.8,
-   "h": 183.3,
-   "confidence": "中"
-  },
-  {
    "id": "fridge:IRGN-C50A",
    "name": "アイリスオーヤマ 冷蔵庫 IRGN-C50A",
    "kind": "fridge",
@@ -1186,12 +1186,12 @@
    "confidence": "中"
   },
   {
-   "id": "fridge:JR-G41A",
-   "name": "ハイアール 冷蔵庫 JR-G41A",
+   "id": "fridge:MR-WZ61N",
+   "name": "三菱電機 冷蔵庫 MR-WZ61N",
    "kind": "fridge",
-   "w": 70.0,
-   "d": 59.4,
-   "h": 185.0,
+   "w": 68.5,
+   "d": 73.8,
+   "h": 183.3,
    "confidence": "中"
   },
   {
